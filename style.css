@@ -1,0 +1,96 @@
+/* Custom CSS for Analytics Dashboard */
+
+/* Main container styling */
+.stApp {
+    background-color: #f8f9fa;
+}
+
+/* Metric cards */
+.stMetric {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Chart containers */
+.stPlotlyChart {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* Button styling */
+.stButton button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.stButton button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Sidebar styling */
+.css-1d391kg {
+    background-color: white;
+    border-right: 1px solid #e0e0e0;
+}
+
+/* Headers */
+h1, h2, h3 {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* Dataframe styling */
+.dataframe {
+    font-size: 14px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Tabs styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 8px;
+    padding: 8px 16px;
+    background-color: #f0f2f6;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #667eea;
+    color: white;
+}
+
+/* Loading spinner */
+.stSpinner > div {
+    border-top-color: #667eea;
+}
+
+/* Success messages */
+.stSuccess {
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+/* Warning messages */
+.stWarning {
+    background-color: #fff3cd;
+    color: #856404;
+    border-radius: 8px;
+    padding: 10px;
+}

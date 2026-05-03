@@ -1,0 +1,17 @@
+{
+    "app_name": "Analytics Dashboard Pro",
+    "version": "1.0.0",
+    "theme": {
+        "primary_color": "#667eea",
+        "secondary_color": "#764ba2",
+        "background_color": "#f8f9fa"
+    },
+    "charts": {
+        "default_height": 500,
+        "default_colors": ["#667eea", "#764ba2", "#f093fb", "#4facfe", "#43e97b"]
+    },
+    "data": {
+        "max_file_size_mb": 200,
+        "supported_formats": ["xlsx", "xls", "csv"]
+    }
+}
